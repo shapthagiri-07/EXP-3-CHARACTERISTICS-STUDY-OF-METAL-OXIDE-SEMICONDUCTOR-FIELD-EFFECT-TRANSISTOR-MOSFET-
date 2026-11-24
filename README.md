@@ -23,7 +23,7 @@ Linear Region: The MOSFET operates in the linear region when VGS > VT and VDS < 
 Saturation Region: The MOSFET operates in saturation when VGS > VT and VDS ≥ (VGS − VT).
 Drain resistance is obtained from the slope of the drain characteristic:
 rd = dVDS / dID    (with VGS kept constant)
-4. CIRCUIT DIAGRAM
+4. CIRCUIT DIAGRAM 
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
 [Insert LTspice Transfer Characteristics Circuit Diagram Here]
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
@@ -70,22 +70,18 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
+CIRCUIT DIAGRAM:
+<img width="846" height="401" alt="WhatsApp Image 2026-11-24 at 8 16 28 AM" src="https://github.com/user-attachments/assets/8dfa8897-9714-428f-a295-b5824fd8cdb3" />
+GRAPH:
+<img width="1600" height="337" alt="WhatsApp Image 2026-11-24 at 8 16 37 AM" src="https://github.com/user-attachments/assets/0ef6d8ab-7f82-4818-81c4-5447e6116273" />
+
 
  ID vs. VDS for different values of VGS.
 
 
 
-8. CALCULATIONS
-Transconductance:
-gm = ΔID / ΔVGS
-Therefore,  gm = __________________ S
-Drain Resistance:
-rd = ΔVDS / ΔID
-Therefore,  rd = __________________ Ω
-9. RESULT
-Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
-rd = __________________ Ω
+
+
 10. PRECAUTIONS
 •	Check the MOSFET terminal connections before starting the simulation.
 •	Use appropriate voltage sweep limits.
