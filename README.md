@@ -56,7 +56,9 @@ S. No.	VGS (V)	VDS (V)	ID (mA)
 5			
 6			
 7			
-8			
+8
+<img width="1920" height="1080" alt="E3 c" src="https://github.com/user-attachments/assets/3d75ceaf-6f11-49df-8a61-e09e7ea2368f" />
+
 Graph: Plot ID vs. VGS for constant VDS.
 B. Drain Characteristics
 S. No.	VDS (V)	VGS (V)	ID (mA)
@@ -67,7 +69,9 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 5			
 6			
 7			
-8			
+8	
+<img width="1920" height="1080" alt="e3 g" src="https://github.com/user-attachments/assets/a49e908f-0898-4495-8e05-b41ae9fb4775" />
+
 Repeat the observation for different constant values of VGS.
 Simulation Results
 
