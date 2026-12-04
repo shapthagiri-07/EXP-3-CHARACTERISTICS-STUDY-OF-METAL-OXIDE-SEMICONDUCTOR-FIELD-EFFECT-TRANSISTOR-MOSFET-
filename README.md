@@ -69,12 +69,13 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 7			
 8			
 Repeat the observation for different constant values of VGS.
-Simulation Results
+
 CIRCUIT DIAGRAM:
 <img width="846" height="401" alt="WhatsApp Image 2026-11-24 at 8 16 28 AM" src="https://github.com/user-attachments/assets/8dfa8897-9714-428f-a295-b5824fd8cdb3" />
-GRAPH:
-<img width="1600" height="337" alt="WhatsApp Image 2026-11-24 at 8 16 37 AM" src="https://github.com/user-attachments/assets/0ef6d8ab-7f82-4818-81c4-5447e6116273" />
 
+simulation result:
+
+<img width="1528" height="862" alt="image" src="https://github.com/user-attachments/assets/ed12f9f7-a45a-4a57-bdd4-ef45c80c4ac8" />
 
  ID vs. VDS for different values of VGS.
 
