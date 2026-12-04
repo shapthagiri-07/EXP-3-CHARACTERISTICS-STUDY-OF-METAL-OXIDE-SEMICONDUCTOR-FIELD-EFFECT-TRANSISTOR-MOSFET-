@@ -70,10 +70,10 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 6			
 7			
 8	
-<img width="1920" height="1080" alt="e3 g" src="https://github.com/user-attachments/assets/a49e908f-0898-4495-8e05-b41ae9fb4775" />
 
 Repeat the observation for different constant values of VGS.
 Simulation Results
+<img width="1528" height="862" alt="image" src="https://github.com/user-attachments/assets/d859e72e-633e-46ba-b3b4-0cc65f77e991" />
 
  ID vs. VDS for different values of VGS.
 
